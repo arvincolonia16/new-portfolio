@@ -1,0 +1,170 @@
+import random
+
+# Game statistics
+total_games = 0
+total_wins = 0
+total_attempts = 0
+leaderboard = []  # List to store top players
+
+# ASCII Art Title
+def show_title():
+    print("""
+╔═══════════════════════════════════════╗
+║                                       ║
+║    🎯  NUMBER GUESSING GAME  🎯      ║
+║         ═══════════════════          ║
+║      Can you beat the record?        ║
+║                                       ║
+╔═══════════════════════════════════════╝
+""")
+
+# Easter eggs - special messages for certain numbers
+def check_easter_egg(guess):
+    if guess == 42:
+        print("💡 Fun fact: 42 is the Answer to Life, the Universe, and Everything!")
+    elif guess == 69:
+        print("😏 Nice.")
+    elif guess == 100:
+        print("💯 That's a perfect score number!")
+    elif guess == 7:
+        print("🍀 Lucky number 7!")
+    elif guess == 13:
+        print("😱 Unlucky 13... or is it?")
+
+# Show game statistics
+def show_stats():
+    print("\n📊 === GAME STATISTICS === 📊")
+    print(f"Total Games Played: {total_games}")
+    print(f"Total Wins: {total_wins}")
+    if total_wins > 0:
+        average = total_attempts / total_wins
+        print(f"Average Attempts per Win: {average:.1f}")
+    print("═" * 30)
+
+# Show leaderboard
+def show_leaderboard():
+    if len(leaderboard) == 0:
+        print("\n🏆 Leaderboard is empty. Be the first champion!")
+        return
+    
+    print("\n🏆 === TOP 5 CHAMPIONS === 🏆")
+    # Sort leaderboard by attempts (lowest first)
+    sorted_board = sorted(leaderboard, key=lambda x: x['attempts'])
+    
+    for i, player in enumerate(sorted_board[:5]):  # Show top 5
+        medal = "🥇" if i == 0 else "🥈" if i == 1 else "🥉" if i == 2 else "🏅"
+        print(f"{medal} {i+1}. {player['name']} - {player['attempts']} attempts ({player['difficulty']})")
+    print("═" * 40)
+
+# Add player to leaderboard
+def add_to_leaderboard(name, attempts, difficulty):
+    leaderboard.append({
+        'name': name,
+        'attempts': attempts,
+        'difficulty': difficulty
+    })
+
+# Main game starts here
+show_title()
+
+# Get player name
+player_name = input("🎮 Enter your name, champion: ")
+print(f"\nWelcome, {player_name}! Let's see what you've got! 💪\n")
+
+# Main game loop
+while True:
+    # Choose difficulty
+    print("🎚️  Choose your challenge:")
+    print("   1. 😊 Easy (1-50)")
+    print("   2. 😐 Medium (1-100)")
+    print("   3. 😈 Hard (1-200)")
+    
+    difficulty = input("\nEnter 1, 2, or 3: ")
+    
+    if difficulty == "1":
+        max_number = 50
+        difficulty_name = "Easy"
+    elif difficulty == "2":
+        max_number = 100
+        difficulty_name = "Medium"
+    else:
+        max_number = 200
+        difficulty_name = "Hard"
+    
+    # Set up new game
+    secret_number = random.randint(1, max_number)
+    attempts = 0
+    previous_guess = None
+    total_games += 1
+    
+    print(f"\n🎲 === NEW GAME ({difficulty_name}) === 🎲")
+    print(f"I'm thinking of a number between 1 and {max_number}.")
+    print("Let the hunt begin! 🔍\n")
+    
+    # Guessing loop
+    while True:
+        guess = int(input("➤ Your guess: "))
+        attempts += 1
+        
+        # Check for easter eggs
+        check_easter_egg(guess)
+        
+        # Check if correct
+        if guess == secret_number:
+            print(f"\n🎉🎊 CORRECT! 🎊🎉")
+            print(f"You found it in {attempts} attempts!")
+            
+            # Update statistics
+            total_wins += 1
+            total_attempts += attempts
+            
+            # Add to leaderboard
+            add_to_leaderboard(player_name, attempts, difficulty_name)
+            
+            # Check if it's a great score
+            if attempts <= 5:
+                print("🌟 INCREDIBLE! You're a natural!")
+            elif attempts <= 10:
+                print("👏 Nice work! That's impressive!")
+            
+            break
+        
+        # Give feedback
+        if guess < secret_number:
+            print("📉 Too low!", end=" ")
+        else:
+            print("📈 Too high!", end=" ")
+        
+        # Warmer/colder hints
+        if previous_guess != None:
+            previous_distance = abs(previous_guess - secret_number)
+            current_distance = abs(guess - secret_number)
+            
+            if current_distance < previous_distance:
+                print("🔥 Getting WARMER!")
+            elif current_distance > previous_distance:
+                print("❄️  Getting COLDER!")
+            else:
+                print("↔️  Same distance.")
+        else:
+            print()  # New line
+        
+        # Store guess for next comparison
+        previous_guess = guess
+    
+    # Show stats and leaderboard after each game
+    show_stats()
+    show_leaderboard()
+    
+    # Play again?
+    print(f"\n{player_name}, ready for another round?")
+    play_again = input("Play again? (yes/no): ")
+    
+    if play_again.lower() != "yes":
+        print(f"\n{'═' * 40}")
+        print(f"👋 Thanks for playing, {player_name}!")
+        show_stats()
+        show_leaderboard()
+        print("Come back anytime, champion! 🏆")
+        print(f"{'═' * 40}\n")
+        break

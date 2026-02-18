@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - Arvin Colonia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particles"></div>
+    
+    <div class="thank-you-container">
+        <div class="thank-you-content">
+            <div class="success-icon">✅</div>
+            <h1>Message Received!</h1>
+            <p>Thank you for reaching out! I'll get back to you within 24-48 hours.</p>
+            <a href="index.html" class="back-home-btn">Back to Home</a>
+        </div>
+    </div>
+    
+    <style>
+        .thank-you-container {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .thank-you-content {
+            text-align: center;
+            padding: 60px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            max-width: 600px;
+        }
+        
+        .success-icon {
+            font-size: 100px;
+            margin-bottom: 20px;
+            animation: bounce 1s ease-in-out;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .thank-you-content h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .thank-you-content p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            color: white;
+            opacity: 0.9;
+        }
+        
+        .back-home-btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+        
+        .back-home-btn:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arvin Colonia - Web Developer & IT Support Specialist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader"></div>
+        <p>Loading Portfolio...</p>
+    </div>
+
+    <!-- Particle Background Container -->
+    <div id="particles"></div>
+
+    <!-- Dark Mode Toggle -->
+    <div class="theme-toggle">
+        <input type="checkbox" id="toggle" class="toggle-checkbox">
+        <label for="toggle" class="toggle-label">
+            <span class="toggle-ball">🌙</span>
+        </label>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">↑</button>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">💻</span>
+            <span class="logo-text">Arvin Colonia</span>
+            <span class="logo-tagline">IT Support</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <!-- Add this before the availability badge -->
+<div class="animated-laptop">
+    <div class="laptop-screen">
+        <div class="code-line"></div>
+        <div class="code-line"></div>
+        <div class="code-line"></div>
+    </div>
+</div>
+            <div class="availability-badge">🟢 Currently Open to Internship & Freelance Opportunities</div>
+            <h1 class="hero-title" id="typed-text"></h1>
+            <h2 class="hero-role">Aspiring Web Developer & IT Support Specialist</h2>
+            <p class="hero-subtitle">I build clean, responsive, and user-friendly websites while continuously improving my skills in networking and system setup.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="cta-button primary">View My Projects</a>
+                <a href="#contact" class="cta-button secondary">Contact Me</a>
+            </div>
+        </div>
+        
+        <div class="circle circle1"></div>
+        <div class="circle circle2"></div>
+        <div class="circle circle3"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about fade-in-element">
+        <div class="about-container">
+                <div class="profile-image-wrapper">
+                    <img src="toji profile pic.jpg" alt="Arvin Colonia" class="profile-image">
+                    <div class="profile-ring"></div>
+            <div class="profile-section">
+                </div>
+            </div>
+            <div class="about-content">
+                <h2>About Me</h2>
+                <p>I am a graduate with a strong interest in web development and IT infrastructure. I enjoy building websites, solving technical problems, and learning new technologies.</p>
+                <p>This website is part of my continuous learning journey where I apply modern UI design, animations, and performance optimization techniques.</p>
+                <p class="about-goal"><strong>My goal:</strong> To become a highly skilled developer who builds fast, secure, and scalable systems.</p>
+                
+                <!-- Location & Availability -->
+                <div class="info-badges">
+                    <span class="info-badge">📍 Philippines</span>
+                    <span class="info-badge">💼 Open to Work</span>
+                    <span class="info-badge">🎓 Continuous Learner</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section fade-in-element">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+            <!-- Frontend -->
+            <div class="skill-category">
+                <div class="skill-category-icon">💻</div>
+                <h3>Frontend Development</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Responsive Design</span>
+                    <span class="skill-tag">Basic Animations</span>
+                </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="skill-category">
+                <div class="skill-category-icon">🖥</div>
+                <h3>Backend (Learning)</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">PHP (Basic)</span>
+                    <span class="skill-tag">Node.js (Basic)</span>
+                    <span class="skill-tag">REST APIs</span>
+                    <span class="skill-tag">Database Basics</span>
+                </div>
+            </div>
+
+            <!-- IT & Networking -->
+            <div class="skill-category">
+                <div class="skill-category-icon">🌐</div>
+                <h3>IT & Networking</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Basic Server Setup</span>
+                    <span class="skill-tag">Network Troubleshooting</span>
+                    <span class="skill-tag">Windows Installation</span>
+                    <span class="skill-tag">Remote Desktop Setup</span>
+                </div>
+            </div>
+
+            <!-- Tools -->
+            <div class="skill-category">
+                <div class="skill-category-icon">⚙</div>
+                <h3>Tools & Software</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Git & GitHub</span>
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">Canva</span>
+                    <span class="skill-tag">Figma (Basic)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats-section fade-in-element">
+        <h2 class="section-title">My Journey So Far</h2>
+        <div class="stats-container">
+            <div class="stat-box">
+                <div class="stat-number" data-target="10">0</div>
+                <div class="stat-label">Practice Projects</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number" data-target="100">0</div>
+                <div class="stat-label">Hours of Coding</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number" data-target="5">0</div>
+                <div class="stat-label">Technologies Learned</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number" data-target="2025">0</div>
+                <div class="stat-label">Learning Since</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section fade-in-element">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-icon">🏢</div>
+                <h3>Business Landing Page</h3>
+                <p>A responsive landing page designed for a small business. Includes contact form, smooth animations, and SEO-friendly structure.</p>
+                <div class="project-tech">
+                    <span class="tech-badge">HTML</span>
+                    <span class="tech-badge">CSS</span>
+                    <span class="tech-badge">JavaScript</span>
+                </div>
+                <button class="project-btn">View Project</button>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">💼</div>
+                <h3>IT Service Website Concept</h3>
+                <p>A multi-section website for an IT solutions provider featuring service listings, testimonials, and pricing tables.</p>
+                <div class="project-tech">
+                    <span class="tech-badge">HTML</span>
+                    <span class="tech-badge">CSS</span>
+                    <span class="tech-badge">JavaScript</span>
+                </div>
+                <button class="project-btn">View Project</button>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">👨‍💻</div>
+                <h3>Portfolio Template</h3>
+                <p>A personal portfolio website template with dark/light mode, animated counters, and modern UI effects.</p>
+                <div class="project-tech">
+                    <span class="tech-badge">HTML</span>
+                    <span class="tech-badge">CSS</span>
+                    <span class="tech-badge">JavaScript</span>
+                </div>
+                <button class="project-btn">View Project</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section fade-in-element">
+        <h2 class="section-title">Services I Offer</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🌐</div>
+                <h3>Basic Website Setup</h3>
+                <ul class="service-features">
+                    <li>✔ 3–5 pages</li>
+                    <li>✔ Responsive design</li>
+                    <li>✔ Contact form</li>
+                    <li>✔ Basic SEO setup</li>
+                </ul>
+                <div class="service-price">Starting at ₱3,000</div>
+            </div>
+
+            <div class="service-card featured">
+                <div class="popular-badge">Most Popular</div>
+                <div class="service-icon">🏢</div>
+                <h3>Business Website</h3>
+                <ul class="service-features">
+                    <li>✔ Multi-page layout</li>
+                    <li>✔ SEO optimization</li>
+                    <li>✔ Performance optimization</li>
+                    <li>✔ Mobile-friendly</li>
+                    <li>✔ Email integration</li>
+                </ul>
+                <div class="service-price">Starting at ₱8,000</div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🖥</div>
+                <h3>IT Support Service</h3>
+                <ul class="service-features">
+                    <li>✔ Windows installation</li>
+                    <li>✔ System troubleshooting</li>
+                    <li>✔ Network setup assistance</li>
+                    <li>✔ Remote support</li>
+                </ul>
+                <div class="service-price">Hourly Rate: ₱300/hr</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section fade-in-element">
+        <h2 class="section-title">What People Say</h2>
+        <div class="testimonials-container">
+            <button class="testimonial-nav prev">‹</button>
+            
+            <div class="testimonial-track">
+                <div class="testimonial active">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Arvin is dedicated and always eager to learn new technologies. He delivers projects with attention to detail."</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=12" alt="Reviewer">
+                        <div>
+                            <h4>Project Collaborator</h4>
+                            <span>Web Development Team</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Very responsive and committed to improving his skills. Great work ethic and problem-solving mindset!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=15" alt="Reviewer">
+                        <div>
+                            <h4>Peer Reviewer</h4>
+                            <span>Coding Community</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Arvin shows great potential in web development. His dedication to learning and improvement is impressive."</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=20" alt="Reviewer">
+                        <div>
+                            <h4>Mentor</h4>
+                            <span>Tech Community</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="testimonial-nav next">›</button>
+        </div>
+        <div class="testimonial-dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+        </div>
+    </section>
+
+<!-- Blog Section -->
+<section id="blog" class="blog-section fade-in-element">
+    <h2 class="section-title">Recent Articles</h2>
+    <div class="blog-grid">
+        <article class="blog-card" onclick="window.location.href='blog-windows-install.html'">
+            <div class="blog-image">
+                <img src="https://picsum.photos/400/250?random=10" alt="Windows Installation Guide">
+                <div class="blog-category">Tutorial</div>
+            </div>
+            <div class="blog-content">
+                <h3>How to Install Windows Properly</h3>
+                <p>A step-by-step guide on installing Windows OS correctly, including driver installation and initial setup configurations.</p>
+                <div class="blog-meta">
+                    <span>📅 Jan 2026</span>
+                    <span>⏱ 5 min read</span>
+                </div>
+                <button class="read-more-btn">Read More →</button>
+            </div>
+        </article>
+
+        <article class="blog-card" onclick="window.location.href='blog-small-business-website.html'">
+            <div class="blog-image">
+                <img src="https://picsum.photos/400/250?random=11" alt="Small Business Website">
+                <div class="blog-category">Business</div>
+            </div>
+            <div class="blog-content">
+                <h3>Why Small Businesses Need a Website</h3>
+                <p>Exploring the importance of having an online presence and how it can help small businesses grow their customer base.</p>
+                <div class="blog-meta">
+                    <span>📅 Jan 2026</span>
+                    <span>⏱ 4 min read</span>
+                </div>
+                <button class="read-more-btn">Read More →</button>
+            </div>
+        </article>
+
+        <article class="blog-card" onclick="window.location.href='blog-network-backup.html'">
+            <div class="blog-image">
+                <img src="https://picsum.photos/400/250?random=12" alt="Network Backup Guide">
+                <div class="blog-category">Tech Tips</div>
+            </div>
+            <div class="blog-content">
+                <h3>Basic Network Backup Setup Guide</h3>
+                <p>Learn how to set up a simple network backup system to protect your important files and data from loss.</p>
+                <div class="blog-meta">
+                    <span>📅 Feb 2026</span>
+                    <span>⏱ 6 min read</span>
+                </div>
+                <button class="read-more-btn">Read More →</button>
+            </div>
+        </article>
+    </div>
+</section>
+
+ <!-- Contact Section -->
+<section id="contact" class="contact fade-in-element">
+    <h2>Let's Work Together</h2>
+    <p>Open to entry-level opportunities & freelance work. Feel free to reach out!</p>
+    
+    <div class="contact-info">
+        <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <div>
+                <h4>Email</h4>
+                <p>arvin.colonia16@gmail.com</p>
+            </div>
+        </div>
+        <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+                <h4>Location</h4>
+                <p>Philippines</p>
+            </div>
+        </div>
+        <div class="contact-item">
+            <span class="contact-icon">💼</span>
+            <div>
+                <h4>Availability</h4>
+                <p>Open to Internship & Freelance</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- WORKING CONTACT FORM -->
+    <form class="contact-form" action="https://formsubmit.co/arvin.colonia16@gmail.com" method="POST">
+        
+        <!-- FormSubmit Configuration -->
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" style="display:none">
+        <input type="hidden" name="_template" value="table">
+        
+        <!-- Form Fields -->
+        <div class="form-row">
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Your Email" required>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <input type="text" name="subject" placeholder="Subject" required>
+        </div>
+        
+        <div class="form-group">
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        
+        <button type="submit" class="submit-button">Send Message 📧</button>
+    </form>
+</section>
+    <!-- Footer -->
+    <footer class="fade-in-element">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Arvin Colonia</h3>
+                <p>Aspiring Web Developer & IT Support Specialist building the future, one line of code at a time.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Me</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon" title="Facebook">📘</a>
+                    <a href="#" class="social-icon" title="LinkedIn">💼</a>
+                    <a href="#" class="social-icon" title="GitHub">💻</a>
+                    <a href="#" class="social-icon" title="Email">📧</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Arvin Colonia. Built with passion and dedication.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

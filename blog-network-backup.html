@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Network Backup Setup Guide - Arvin Colonia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="blog-style.css">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div id="particles"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">💻</span>
+            <span class="logo-text">Arvin Colonia</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">← Back to Home</a>
+        </div>
+    </nav>
+
+    <!-- Article Content -->
+    <article class="blog-article">
+        <header class="article-header">
+            <div class="article-category">Tech Tips</div>
+            <h1>Basic Network Backup Setup Guide</h1>
+            <div class="article-meta">
+                <span>📅 February 5, 2026</span>
+                <span>⏱ 6 min read</span>
+                <span>✍️ Arvin Colonia</span>
+            </div>
+        </header>
+
+        <img src="https://picsum.photos/1200/500?random=12" alt="Network Backup" class="article-featured-image">
+
+        <div class="article-content">
+            <p class="lead">Data loss can be devastating for any business or individual. Learn how to set up a reliable network backup system to protect your important files.</p>
+
+            <h2>Why Network Backups Are Essential</h2>
+            <p>Before diving into the setup process, understand why backups are critical:</p>
+            <ul>
+                <li>Hardware can fail unexpectedly</li>
+                <li>Ransomware attacks are increasing</li>
+                <li>Accidental deletion happens</li>
+                <li>Natural disasters can destroy equipment</li>
+                <li>Software corruption can make files unreadable</li>
+            </ul>
+
+            <div class="warning-box">
+                <strong>⚠️ Important:</strong> 60% of companies that lose their data shut down within 6 months. Don't become a statistic!
+            </div>
+
+            <h2>The 3-2-1 Backup Rule</h2>
+            <p>Follow this industry-standard approach:</p>
+            <ul>
+                <li><strong>3</strong> copies of your data (original + 2 backups)</li>
+                <li><strong>2</strong> different types of media (hard drive, cloud, NAS)</li>
+                <li><strong>1</strong> copy stored off-site</li>
+            </ul>
+
+            <h2>What You'll Need</h2>
+            <p>For a basic network backup setup:</p>
+            <ul>
+                <li>Network-attached storage (NAS) device OR external hard drive</li>
+                <li>Router with network capabilities</li>
+                <li>Backup software (many free options available)</li>
+                <li>Computers to back up</li>
+                <li>Reliable internet connection (for cloud backup)</li>
+            </ul>
+
+            <h2>Option 1: Using a NAS Device (Recommended)</h2>
+            
+            <h3>Step 1: Choose Your NAS</h3>
+            <p>Popular budget-friendly options include:</p>
+            <ul>
+                <li>Synology DS series</li>
+                <li>QNAP TS series</li>
+                <li>Western Digital My Cloud</li>
+            </ul>
+
+            <h3>Step 2: Physical Setup</h3>
+            <ol>
+                <li>Connect the NAS to your router using an Ethernet cable</li>
+                <li>Power on the NAS device</li>
+                <li>Wait for initialization (usually indicated by LED lights)</li>
+            </ol>
+
+            <h3>Step 3: Initial Configuration</h3>
+            <ol>
+                <li>Find the NAS on your network (check router admin page or use manufacturer's discovery tool)</li>
+                <li>Access the NAS web interface through your browser</li>
+                <li>Follow the setup wizard to:
+                    <ul>
+                        <li>Create an admin account</li>
+                        <li>Configure RAID (if using multiple drives)</li>
+                        <li>Set up shared folders</li>
+                        <li>Configure user permissions</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <div class="tip-box">
+                <strong>💡 RAID Explained:</strong> RAID 1 (mirroring) offers best protection for beginners. Your data is duplicated across drives, so if one fails, you don't lose anything.
+            </div>
+
+            <h3>Step 4: Set Up Automatic Backups</h3>
+            <p>Most NAS devices come with built-in backup software:</p>
+            <ol>
+                <li>Install the NAS manufacturer's backup client on each computer</li>
+                <li>Configure backup schedule (daily, weekly, or real-time)</li>
+                <li>Select which folders to back up</li>
+                <li>Set retention policies (how long to keep old backups)</li>
+                <li>Enable versioning to keep multiple backup versions</li>
+            </ol>
+
+            <h2>Option 2: Using Windows Built-In Backup</h2>
+            
+            <h3>Setting Up File History (Windows 10/11)</h3>
+            <ol>
+                <li>Connect an external drive to your network (via router USB port)</li>
+                <li>Go to Settings → Update & Security → Backup</li>
+                <li>Click "Add a drive" and select your network drive</li>
+                <li>Turn on "Automatically back up my files"</li>
+                <li>Click "More options" to customize:
+                    <ul>
+                        <li>Backup frequency</li>
+                        <li>How long to keep backups</li>
+                        <li>Which folders to include</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h3>Creating a System Image Backup</h3>
+            <p>For complete system protection:</p>
+            <ol>
+                <li>Open Control Panel → Backup and Restore (Windows 7)</li>
+                <li>Click "Create a system image"</li>
+                <li>Choose your network location</li>
+                <li>Select drives to include</li>
+                <li>Confirm and start the backup</li>
+            </ol>
+
+            <h2>Option 3: Third-Party Backup Software</h2>
+            
+            <h3>Recommended Free Solutions:</h3>
+            <ul>
+                <li><strong>EaseUS Todo Backup:</strong> User-friendly with good features</li>
+                <li><strong>AOMEI Backupper:</strong> Powerful and reliable</li>
+                <li><strong>Macrium Reflect:</strong> Excellent for system imaging</li>
+            </ul>
+
+            <h3>Basic Setup Process:</h3>
+            <ol>
+                <li>Install the backup software on your computer</li>
+                <li>Create a new backup task</li>
+                <li>Select source files/folders</li>
+                <li>Choose network destination</li>
+                <li>Configure schedule and options</li>
+                <li>Run initial backup</li>
+            </ol>
+
+            <h2>Adding Cloud Backup (Off-Site Protection)</h2>
+            <p>For complete protection, add cloud backup as your off-site copy:</p>
+
+            <h3>Popular Cloud Services:</h3>
+            <ul>
+                <li><strong>Google Drive:</strong> 15GB free, integrates well</li>
+                <li><strong>Microsoft OneDrive:</strong> Included with Microsoft 365</li>
+                <li><strong>Backblaze:</strong> Unlimited backup for computers</li>
+                <li><strong>Dropbox:</strong> Easy to use, reliable syncing</li>
+            </ul>
+
+            <h3>Setting Up Cloud Backup:</h3>
+            <ol>
+                <li>Sign up for a cloud storage service</li>
+                <li>Install the desktop application</li>
+                <li>Configure which folders to sync</li>
+                <li>Enable automatic backup</li>
+                <li>Verify files are uploading correctly</li>
+            </ol>
+
+            <div class="tip-box">
+                <strong>💡 Hybrid Approach:</strong> Use local NAS for fast backups and restores, plus cloud for off-site protection. This gives you speed AND security.
+            </div>
+
+            <h2>Best Practices for Network Backups</h2>
+
+            <h3>1. Test Your Backups Regularly</h3>
+            <p>A backup is worthless if you can't restore from it. Test restoration quarterly:</p>
+            <ul>
+                <li>Try restoring random files</li>
+                <li>Verify file integrity</li>
+                <li>Practice full system restoration</li>
+                <li>Document the restoration process</li>
+            </ul>
+
+            <h3>2. Automate Everything</h3>
+            <p>Manual backups get forgotten. Set up automatic schedules and forget about it.</p>
+
+            <h3>3. Monitor Backup Status</h3>
+            <ul>
+                <li>Check backup logs regularly</li>
+                <li>Set up email notifications for failures</li>
+                <li>Verify backups are completing successfully</li>
+            </ul>
+
+            <h3>4. Encrypt Sensitive Data</h3>
+            <p>If backing up to cloud or removable drives:</p>
+            <ul>
+                <li>Enable encryption in backup software</li>
+                <li>Use strong passwords</li>
+                <li>Store encryption keys safely</li>
+            </ul>
+
+            <h3>5. Maintain Your Backup Hardware</h3>
+            <ul>
+                <li>Keep firmware updated</li>
+                <li>Monitor drive health</li>
+                <li>Replace aging hardware proactively</li>
+                <li>Keep backup drives in a cool, dry place</li>
+            </ul>
+
+            <h2>Troubleshooting Common Issues</h2>
+
+            <h3>Backup Runs Very Slowly</h3>
+            <p><strong>Solutions:</strong></p>
+            <ul>
+                <li>Check network speed and connection</li>
+                <li>Use wired connection instead of Wi-Fi</li>
+                <li>Schedule backups during off-peak hours</li>
+                <li>Enable incremental backups instead of full backups</li>
+            </ul>
+
+            <h3>Can't Access Network Drive</h3>
+            <p><strong>Solutions:</strong></p>
+            <ul>
+                <li>Verify network connection</li>
+                <li>Check drive is powered on</li>
+                <li>Confirm correct username/password</li>
+                <li>Restart router and NAS device</li>
+            </ul>
+
+            <h3>Backup Fails Repeatedly</h3>
+            <p><strong>Solutions:</strong></p>
+            <ul>
+                <li>Check available storage space</li>
+                <li>Review error logs for specific issues</li>
+                <li>Temporarily disable antivirus</li>
+                <li>Update backup software</li>
+            </ul>
+
+            <h2>Maintenance Schedule</h2>
+            <p>Keep your backup system healthy:</p>
+
+            <h3>Weekly:</h3>
+            <ul>
+                <li>Verify backups completed successfully</li>
+                <li>Check available storage space</li>
+            </ul>
+
+            <h3>Monthly:</h3>
+            <ul>
+                <li>Test file restoration</li>
+                <li>Review and update backup selections</li>
+                <li>Clean up old backup versions if needed</li>
+            </ul>
+
+            <h3>Quarterly:</h3>
+            <ul>
+                <li>Perform full restoration test</li>
+                <li>Update backup software and firmware</li>
+                <li>Review backup strategy and adjust as needed</li>
+            </ul>
+
+            <h3>Yearly:</h3>
+            <ul>
+                <li>Evaluate hardware condition</li>
+                <li>Consider upgrading storage capacity</li>
+                <li>Review and update disaster recovery plan</li>
+            </ul>
+
+            <h2>Conclusion</h2>
+            <p>Setting up a network backup system might seem complex, but it's one of the most important things you can do to protect your data. Start simple with one method, test it thoroughly, and expand your backup strategy over time.</p>
+
+            <p>Remember: the best backup system is one that runs automatically and gets tested regularly. Don't wait until disaster strikes—start backing up today!</p>
+
+            <div class="cta-box">
+                <h3>Need Help Setting Up Your Backups?</h3>
+                <p>I offer IT support services including network backup setup and configuration. Let's ensure your data is protected!</p>
+                <a href="index.html#contact" class="cta-link">Get Professional Help →</a>
+            </div>
+        </div>
+
+        <div class="article-footer">
+            <div class="article-tags">
+                <span class="tag">Network</span>
+                <span class="tag">Backup</span>
+                <span class="tag">Data Protection</span>
+                <span class="tag">IT Support</span>
+            </div>
+            <div class="article-share">
+                <p>Share this article:</p>
+                <button class="share-btn">📘 Facebook</button>
+                <button class="share-btn">🐦 Twitter</button>
+                <button class="share-btn">💼 LinkedIn</button>
+            </div>
+        </div>
+
+        <div class="back-to-blog">
+            <a href="index.html#blog" class="back-btn">← Back to All Articles</a>
+        </div>
+    </article>
+
+    <footer>
+        <p>© 2026 Arvin Colonia. Built with passion and dedication.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
